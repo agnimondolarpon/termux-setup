@@ -141,3 +141,9 @@ else
 fi
 
 log "done. Close and reopen Termux (or run: exec zsh)."
+
+# ---- 7. Arrow key bindings ------------------------------------------
+bindkey '^[[A' up-line-or-history
+bindkey '^[[B' down-line-or-history
+bindkey '^[[C' forward-char
+bindkey '^[[D' backward-char
